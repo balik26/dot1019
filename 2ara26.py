@@ -105,7 +105,7 @@ if random.random()< 0.20:
 print("You found:", chest, "and", rnd_gold, "gold!")'''
 
 #Lab B
-from datetime import datetime, timedelta
+'''from datetime import datetime, timedelta
 cooldown = timedelta(seconds=10)
 last_dash= datetime.now() - cooldown
 while True:
@@ -119,6 +119,9 @@ while True:
             last_dash = now
         else:
             left = (last_dash + cooldown) - now
-            print(f"On cooldown. {left.seconds}s left")
+            print(f"On cooldown. {left.seconds}s left")'''
+
+#Lab C
+
     
 
