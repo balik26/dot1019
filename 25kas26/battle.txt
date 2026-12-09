@@ -1,0 +1,3 @@
+--- Battle Starts ---
+Hero deals 20 dmg
+Goblin loses 20 hp

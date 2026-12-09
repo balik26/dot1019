@@ -1,0 +1,17 @@
+grades = []
+print(grades)
+
+grade = input("Grade:")
+while grade != "":
+    grades.append(int(grade))
+    grade = input("Grade:")
+print(grades)
+total = 0
+for n in grades:
+    total += n
+print(f"Total: {total}")
+if len(grades) > 0:
+   low = grades[0]
+   for n in grades:
+    if n < low:
+        print(f"Low: {low}") 

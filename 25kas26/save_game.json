@@ -1,0 +1,8 @@
+{
+    "name": "Aria",
+    "hp": 100,
+    "item": [
+        "sword",
+        "potion"
+    ]
+}

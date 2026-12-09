@@ -1,0 +1,4 @@
+Hero : Aria
+Class : Mage
+Aria hit Goblin for 15 dmg.
+Goblin fainted!

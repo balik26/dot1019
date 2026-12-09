@@ -1,0 +1,10 @@
+{
+    "volume": 80,
+    "fullscreen": true,
+    "keybinds": [
+        "W",
+        "A",
+        "S",
+        "D"
+    ]
+}

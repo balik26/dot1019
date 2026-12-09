@@ -1,0 +1,30 @@
+name = input("Name:")
+enemyhp = 25
+turn = 0
+card = " "
+
+while enemyhp > 0:
+    turn += 1
+    hit =  int(input("Hit?:"))
+    
+    if hit > 0:
+       enemyhp -= hit
+       print(f"Enemy HP: {enemyhp}")
+       
+    else:
+        print("Enemy laughs!")
+        print(f"Enemy HP: {enemyhp}")
+     
+    
+        
+print(f"{name} wins in {turn} turns!")
+for ch in name:
+    card += f"[{ch}]"
+print(card)
+
+
+
+
+
+    
+

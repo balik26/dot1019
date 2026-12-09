@@ -1,0 +1,1 @@
+{'name': 'Aria', 'hp': 100, 'items': ['sword', 'potion']}
